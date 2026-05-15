@@ -1,0 +1,11 @@
+sale_id,product_name,category,quantity,price,total_amount,sale_date
+1,Laptop,Electronics,2,50000,100000,2026-05-15
+2,Smartphone,Electronics,5,20000,100000,2026-05-16
+3,T-Shirt,Clothing,10,500,5000,2026-05-17
+4,Jeans,Clothing,4,1500,6000,2026-05-18
+5,Headphones,Electronics,3,2000,6000,2026-05-19
+6,Milk,Grocery,20,50,1000,2026-05-20
+7,Bread,Grocery,15,30,450,2026-05-21
+8,Laptop,Electronics,1,50000,50000,2026-05-22
+9,Smartphone,Electronics,2,20000,40000,2026-05-23
+10,T-Shirt,Clothing,5,500,2500,2026-05-24
